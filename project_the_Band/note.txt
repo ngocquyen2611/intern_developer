@@ -1,0 +1,21 @@
+cac thanh phan phan tich:
+    + header: thanh ngang tren đầu
+    + navigation: điều hướng (click vào để trỏ sang trang khác)
+    + content
+    + breadcrumb: giống cd( ex: khoa hoc >> bai 1) 
+    + Sidebar: giong nhu menu(coi nhu navigation phụ, ben trai, phải)
+    + slider: ảnh/video trượt như slide
+    + footer: chân trang
+    + banner: quảng cáo 
+=============================================
+phân tích kỹ về các thành phần bên trong:
+1. phân tích 
+    1.header
+    2.Slider
+    3.Content
+        1.About
+        2.Tour
+        3.Contact
+        4.Images
+    4. Footer
+2.Xây base 

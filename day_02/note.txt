@@ -1,0 +1,9 @@
+background-image: url(), size, repeat
+linear-gradient(goc xoay,mau,mau)
+cover-ko khoang trang, contain: day du, thua khoang trang de chay day du
+background-position: dinh vao ben nao
+position: // de len vi tri cua phan khac
+	+ relative: vi tri tuong doi // lay vi tri cu cua the lam goc, tu day moi chinh
+	+ absolute: vi tri Tuyet doi // lay vi tri cua the cha co chua position gan nhat lam goc
+	+ fixed: vi tri phu thuoc // co dinh so voi trinh duyet
+	+ sticky: 

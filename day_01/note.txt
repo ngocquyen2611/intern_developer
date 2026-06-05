@@ -1,0 +1,37 @@
++ khai bao dinh nghia html <!DOCTYPE>
++ the dong/mo (<></>)
++ tag <title> tieu de trang web
+<meta charset = "utf-8" trang web su dung duoc tieng viet
+1. the heading <h1>-h6 tieu de trong trang web
+2. paragraph <p> doan van
+3.image- img anh
+4. anchor - <a> duong dan den link khac ( <a href="")
+5. ul danh sach the /li - ten muc danh sach
+6. table - bang (thead - body) ( th - tieu de trong bang, tr- dong, td- noi dung cua tung cot)
+7.input <input type = "...">
+8.<button> nut bam
++attribute: thuoc tinh the html
+
+=======================================================
+CSS
++internal: su dung 1 cap the <style> trong chinh file html
+ external: tao file ben ngoai, su dung cap the de link voi the html
+ inline: su dung truc tiep thuoc tinh trong the mo, thuoc tinh style
++ id: dinh danh duy nhat, class: dung dinh danh cho nhieu the
+(truy cap bang# , .)
++ selectors: class a.b(&&) class a. b(lop con cua a)
++ thu tu uu tien :inline , id, class, tag (!important, dac biet uu tien)
+rem phu thuoc dinh nghia cua fs trong html, 
+em tim the chua no, rong/dai dan ra den html,
+vh ,vw: cao, rong cua trinh duyet
++ function: var() thay mau, lineear: chuyen mau theo tuyen tinh
+rgb, rgba: thay doi mau
++pseudo classes: lop gia dinh nghia toan ham html, hover: hien thi khi con tro tro vao the
+active: nhan va giu de hien ra cac thay doi
+first/last child: <li> dau cuoi/ <ui>
++pseudo elements: ::before, ::after can "content rong" de co the neu voi may tinh rang dang chay, de may ra soat va cap nhat sua duoc nhieu thu hon ngoai van ban, display su dung de tao khung, 
+======================================
++ padding: cach le chu trong hop
+  border: to mau vien, le
+  margin: di chuyen hop sang trai/phai/tren/duoi
+
